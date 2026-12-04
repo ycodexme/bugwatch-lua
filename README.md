@@ -20,7 +20,7 @@ local bugwatch = require("bugwatch.init")
 
 math.randomseed(os.time())  -- recommended for unique event ids
 
-bugwatch.init("https://bw-YOUR_KEY@bugwatch-api.loadmindx.com/api/1", {
+bugwatch.init("https://bw-YOUR_KEY@bugwatch-api.querymindx.tech/api/1", {
   environment = "production",
   release = "1.0.0",
 })

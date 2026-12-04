@@ -10,7 +10,7 @@ local function test(name, fn)
 end
 
 test("dsn parsing https ok", function()
-  local parsed = assert(bugwatch.parse_dsn("https://bw-abc123@bugwatch-api.loadmindx.com/api/1"))
+  local parsed = assert(bugwatch.parse_dsn("https://bw-abc123@bugwatch-api.querymindx.tech/api/1"))
   assert(parsed.public_key == "bw-abc123")
   assert(parsed.store_url:match("/api/1/store/$"))
 end)
